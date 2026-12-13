@@ -1,0 +1,328 @@
+```html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Notes - कक्षा 6 से 12 तक के आसान स्टडी नोट्स और PDF</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* मोबाइल पर हॉरिजॉन्टल स्क्रॉल को साफ दिखाने के लिए */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.22s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="bg-gradient-to-r from-indigo-900 via-blue-900 to-indigo-800 text-white sticky top-0 z-30 shadow-lg">
+        <div class="max-w-5xl mx-auto px-4 py-3.5">
+            <!-- Top Row: Logo + WhatsApp Contact Button -->
+            <div class="flex items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="bg-white/15 p-2 rounded-xl border border-white/20 shrink-0">
+                        <svg class="w-6 h-6 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <h1 class="text-lg sm:text-xl font-bold tracking-tight leading-tight truncate">My Study Notes</h1>
+                        <p class="text-[11px] sm:text-xs text-indigo-200 font-medium truncate">कक्षा 6 से 12 तक के आसान स्टडी नोट्स और PDF</p>
+                    </div>
+                </div>
+
+                <!-- Direct WhatsApp Contact Button -->
+                <button
+                    onclick="openDirectWhatsApp()"
+                    class="shrink-0 inline-flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold px-3 py-2 rounded-xl shadow-sm transition active:scale-95"
+                    title="WhatsApp पर संपर्क करें"
+                >
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5.016L2 22l5.156-1.359c1.469.797 3.125 1.219 4.875 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.312.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.156.344-.312.516-.156.172-.328.391-.469.531-.156.156-.312.328-.141.625.172.297.781 1.297 1.688 2.109 1.172 1.031 2.141 1.359 2.453 1.516.312.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.312.406-.266.688-.156.281.109 1.781.844 2.094 1 .312.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+                    </svg>
+                    <span class="hidden sm:inline">WhatsApp संपर्क</span>
+                    <span class="sm:hidden">संपर्क</span>
+                </button>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="relative">
+                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+                    </svg>
+                </span>
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="चैप्टर, टॉपिक या विषय खोजें... (जैसे: त्रिकोणमिति, विज्ञान, Class 10)"
+                    class="w-full pl-10 pr-10 py-2.5 rounded-xl bg-white text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 shadow-sm"
+                />
+                <button
+                    id="clearSearchBtn"
+                    onclick="clearSearch()"
+                    class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-600"
+                    aria-label="Clear search"
+                >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="max-w-5xl w-full mx-auto px-4 py-5 flex-grow">
+
+        <!-- Class Filter Tabs -->
+        <section class="mb-4">
+            <div class="flex items-center justify-between mb-2">
+                <h2 class="text-xs sm:text-sm font-bold text-slate-700 flex items-center gap-1.5">
+                    <span>🎓</span> कक्षा चुनें (Select Class)
+                </h2>
+                <span id="resultCount" class="text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-100 px-2.5 py-0.5 rounded-full">
+                    0 नोट्स
+                </span>
+            </div>
+            <div id="classTabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+                <!-- JS द्वारा भरा जाएगा -->
+            </div>
+        </section>
+
+        <!-- Subject Filter Pills -->
+        <section class="mb-6">
+            <div id="subjectPills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+                <!-- JS द्वारा भरा जाएगा -->
+            </div>
+        </section>
+
+        <!-- Notes Cards Grid -->
+        <section>
+            <div id="notesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- JS द्वारा कार्ड्स रेंडर होंगे -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="hidden text-center py-12 px-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+                <div class="text-4xl mb-3">📚</div>
+                <h3 class="text-base font-bold text-slate-800 mb-1">कोई नोट्स नहीं मिले</h3>
+                <p class="text-sm text-slate-500 mb-4">इस फ़िल्टर या सर्च के लिए अभी कोई नोट्स उपलब्ध नहीं हैं।</p>
+                <button
+                    onclick="resetFilters()"
+                    class="bg-indigo-700 hover:bg-indigo-800 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition active:scale-95"
+                >
+                    सभी नोट्स देखें (Reset)
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slate-900 text-slate-300 mt-10">
+        <div class="max-w-5xl mx-auto px-4 py-7 text-center sm:text-left sm:flex items-center justify-between gap-4">
+            <div class="mb-4 sm:mb-0">
+                <h3 class="text-white font-bold text-base">My Study Notes</h3>
+                <p class="text-xs text-slate-400 mt-0.5">कक्षा 6 से 12 तक के छात्रों के लिए सरल, सटीक और परीक्षा-उपयोगी PDF नोट्स।</p>
+            </div>
+            <div class="flex justify-center sm:justify-end gap-2.5">
+                <button
+                    onclick="openDirectWhatsApp()"
+                    class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition active:scale-95"
+                >
+                    💬 WhatsApp पर मदद लें
+                </button>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 py-3.5 text-center text-xs text-slate-500">
+            © 2026 My Study Notes • सभी अधिकार सुरक्षित
+        </div>
+    </footer>
+
+    <!-- ==================== FREE PDF PREVIEW MODAL ==================== -->
+    <div id="freeModal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+        <div class="bg-white rounded-2xl max-w-lg w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden animate-fade-up">
+            <!-- Header -->
+            <div class="bg-indigo-900 text-white px-4 py-3.5 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                    <span id="freeModalBadge" class="inline-block text-[11px] font-semibold bg-emerald-500/25 text-emerald-200 border border-emerald-400/30 px-2 py-0.5 rounded-md mb-1">FREE PDF</span>
+                    <h3 id="freeModalTitle" class="font-bold text-sm sm:text-base truncate">Chapter Title</h3>
+                </div>
+                <button onclick="closeModal('freeModal')" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition shrink-0" aria-label="Close">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Body -->
+            <div class="p-4 sm:p-5 overflow-y-auto bg-slate-50 flex-grow space-y-3">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs">
+                    <div class="flex items-center justify-between text-xs text-slate-500 border-b border-slate-100 pb-2 mb-3">
+                        <span id="freeModalClassSub" class="font-semibold text-indigo-800">Class 10 • विज्ञान</span>
+                        <span id="freeModalPages">12 Pages</span>
+                    </div>
+                    <p id="freeModalDesc" class="text-sm text-slate-700 leading-relaxed mb-3"></p>
+                    <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl p-3 text-xs text-indigo-900">
+                        <strong>नोट्स में शामिल:</strong> आसान हिंदी व्याख्या, महत्वपूर्ण सूत्र, और बोर्ड परीक्षा में पूछे जाने वाले प्रश्न-उत्तर।
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Actions -->
+            <div class="px-4 py-3 bg-white border-t border-slate-200 flex items-center justify-between gap-2.5">
+                <button onclick="closeModal('freeModal')" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">
+                    बंद करें
+                </button>
+                <a
+                    id="freeDownloadLink"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="handleFreeDownloadClick(event)"
+                    class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition active:scale-95"
+                >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    PDF डाउनलोड करें
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PAID NOTES (UPI / WHATSAPP) MODAL ==================== -->
+    <div id="paidModal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+        <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden animate-fade-up">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-amber-600 to-orange-600 text-white px-4 py-3.5 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                    <span id="paidModalPriceBadge" class="inline-block text-[11px] font-bold bg-white/20 px-2.5 py-0.5 rounded-md mb-1">प्रीमियम PDF • ₹20</span>
+                    <h3 id="paidModalTitle" class="font-bold text-sm sm:text-base truncate">Chapter Title</h3>
+                </div>
+                <button onclick="closeModal('paidModal')" class="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 transition shrink-0" aria-label="Close">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Body: Simple 3-Step Payment Guide -->
+            <div class="p-4 sm:p-5 overflow-y-auto bg-slate-50 flex-grow space-y-3.5">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs">
+                    <p id="paidModalInfo" class="text-xs font-semibold text-indigo-800 mb-1"></p>
+                    <p id="paidModalDesc" class="text-sm text-slate-600 leading-relaxed"></p>
+                </div>
+
+                <!-- UPI Payment Box -->
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+                    <h4 class="text-sm font-bold text-amber-950 mb-2.5 flex items-center gap-1.5">
+                        <span>💳</span> PDF खरीदने के 3 आसान कदम:
+                    </h4>
+                    <ol class="text-xs sm:text-sm text-amber-900 space-y-2 list-decimal list-inside">
+                        <li>नीचे दी गई <strong>UPI ID</strong> पर <strong id="paidModalAmountText">₹20</strong> का पेमेंट करें (PhonePe / GPay / Paytm)।</li>
+                        <li>पेमेंट का <strong>स्क्रीनशॉट</strong> लें।</li>
+                        <li>नीचे दिए गए <strong>WhatsApp बटन</strong> पर क्लिक करके स्क्रीनशॉट भेजें — 2 मिनट में PDF आपके WhatsApp पर मिल जाएगी।</li>
+                    </ol>
+
+                    <!-- Copyable UPI ID -->
+                    <div class="mt-3.5 flex items-center justify-between gap-2 bg-white border border-amber-300 rounded-xl px-3 py-2">
+                        <div class="min-w-0">
+                            <span class="block text-[10px] font-semibold text-slate-400 uppercase">UPI ID</span>
+                            <span id="upiIdDisplay" class="text-sm font-bold text-slate-800 truncate block">mystudynotes@upi</span>
+                        </div>
+                        <button
+                            onclick="copyUpiId()"
+                            class="shrink-0 bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-bold px-3 py-1.5 rounded-lg transition active:scale-95"
+                        >
+                            कॉपी करें
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Actions -->
+            <div class="px-4 py-3 bg-white border-t border-slate-200 flex items-center justify-between gap-2.5">
+                <button onclick="closeModal('paidModal')" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">
+                    बंद करें
+                </button>
+                <button
+                    id="paidWhatsAppBtn"
+                    class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition active:scale-95"
+                >
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5.016L2 22l5.156-1.359c1.469.797 3.125 1.219 4.875 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.312.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.156.344-.312.516-.156.172-.328.391-.469.531-.156.156-.312.328-.141.625.172.297.781 1.297 1.688 2.109 1.172 1.031 2.141 1.359 2.453 1.516.312.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.312.406-.266.688-.156.281.109 1.781.844 2.094 1 .312.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+                    </svg>
+                    WhatsApp पर PDF लें
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toastContainer" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-sm pointer-events-none"></div>
+
+    <!-- ==================== JAVASCRIPT CONFIGURATION & LOGIC ==================== -->
+    <script>
+        /* =====================================================================
+           ⚙️ आसान सेटिंग्स (यहाँ अपना WhatsApp नंबर और UPI ID बदलें)
+           ===================================================================== */
+        const WHATSAPP_NUMBER = "91XXXXXXXXXX"; // अपना 10 अंकों का नंबर 91 के साथ लिखें (जैसे: 919876543210)
+        const UPI_ID = "mystudynotes@upi";      // यहाँ अपनी असली UPI ID डालें (PhonePe / GPay / Paytm)
+
+        /* =====================================================================
+           📚 नोट्स डेटा लिस्ट (नए PDF जोड़ने के लिए बस नीचे एक नया आइटम जोड़ें)
+           - isFree: true  -> फ्री PDF (pdfLink में अपना Google Drive लिंक डालें)
+           - isFree: false -> पेड PDF (price में ₹20 या ₹29 लिखें)
+           ===================================================================== */
+        const notesData = [
+            {
+                id: 1,
+                classLevel: "Class 10",
+                subject: "विज्ञान (Science)",
+                subjectKey: "Science",
+                title: "अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण",
+                description: "संतुलित समीकरण, अभिक्रियाओं के प्रकार और बोर्ड परीक्षा के महत्वपूर्ण प्रश्न-उत्तर।",
+                pages: "14 Pages",
+                isFree: true,
+                price: 0,
+                pdfLink: "https://drive.google.com/file/d/YOUR_PDF_LINK_HERE/view"
+            },
+            {
+                id: 2,
+                classLevel: "Class 10",
+                subject: "गणित (Maths)",
+                subjectKey: "Maths",
+                title: "अध्याय 8: त्रिकोणमिति का परिचय (Trigonometry)",
+                description: "सभी सूत्र, 0° से 90° सारणी ट्रिक और NCERT प्रश्नावली के पूरे हल।",
+                pages: "18 Pages",
+                isFree: false,
+                price: 20,
+                pdfLink: ""
+            },
+            {
+                id: 3,
+                classLevel: "Class 10",
+                subject: "सा
